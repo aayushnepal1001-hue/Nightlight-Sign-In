@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#171717" />
+    <title>Nightlight | Sign in</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="scene" data-lamp-on="false">
+      <div class="grain" aria-hidden="true"></div>
+      <div class="ceiling" aria-hidden="true"></div>
+      <div class="lamp-glow" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Nightlight home">
+          <span class="brand-mark" aria-hidden="true"><span></span></span>
+          <span>nightlight</span>
+        </a>
+        <p class="top-note">quiet hours / <span>01</span></p>
+      </header>
+
+      <section class="login-layout" aria-labelledby="welcome-title">
+        <div class="copy-column">
+          <p class="eyebrow"><span class="status-dot"></span> your private corner</p>
+          <h1 id="welcome-title">A softer way<br />to <em>arrive.</em></h1>
+          <p class="intro">Your notes, ideas, and in-between thoughts are waiting in the warm light.</p>
+          <p class="hint">Pull the cord to turn on the light <span aria-hidden="true">↗</span></p>
+        </div>
+
+        <div class="form-column">
+          <form class="login-card" id="login-form">
+            <div class="card-heading">
+              <div>
+                <p class="card-kicker">welcome back</p>
+                <h2>Sign in</h2>
+              </div>
+              <span class="card-index">01 / 02</span>
+            </div>
+
+            <label for="email">Email address</label>
+            <div class="field-wrap">
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+              <span class="field-line" aria-hidden="true"></span>
+            </div>
+
+            <div class="label-row">
+              <label for="password">Password</label>
+              <a href="#">Forgot?</a>
+            </div>
+            <div class="field-wrap password-wrap">
+              <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required />
+              <button class="password-toggle" type="button" aria-label="Show password" aria-pressed="false">show</button>
+              <span class="field-line" aria-hidden="true"></span>
+            </div>
+
+            <button class="submit-button" type="submit">
+              <span>Enter the room</span>
+              <span class="button-arrow" aria-hidden="true">↗</span>
+            </button>
+            <p class="form-message" role="status" aria-live="polite"></p>
+            <p class="signup-copy">New here? <a href="#">Make a little space <span aria-hidden="true">↗</span></a></p>
+          </form>
+        </div>
+      </section>
+
+      <div class="lamp-rig" aria-label="Lamp control">
+        <div class="lamp-wire" aria-hidden="true"></div>
+        <div class="lamp-cap" aria-hidden="true"></div>
+        <button class="lamp" id="lamp-control" type="button" aria-label="Turn lamp on" aria-pressed="false">
+          <span class="lamp-shade" aria-hidden="true"></span>
+          <span class="lamp-bulb" aria-hidden="true"></span>
+        </button>
+        <button class="pull-cord" id="pull-cord" type="button" aria-label="Pull lamp cord to turn light on">
+          <span class="cord-line" aria-hidden="true"></span>
+          <span class="cord-knob" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <footer class="footer">
+        <span>© 2024 nightlight studio</span>
+        <span class="footer-rule" aria-hidden="true"></span>
+        <span>made for slower evenings</span>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
